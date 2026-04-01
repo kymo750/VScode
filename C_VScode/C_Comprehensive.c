@@ -27,14 +27,14 @@ int main()
     printf("%d", x8);
 
     //条件
-    if()
+    if(x7 <= 5)
     {
-
+        printf("Do you want somr juice?");
     }
 
-    if else()
+    else if ( x7 <= 10)
     {
-
+        printf("This is so good!");
     }
 
     else
