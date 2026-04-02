@@ -41,13 +41,14 @@ int main()
     {
 
     }
+    
     //循环
-    for()
+    for();
     {
 
     }
 
-    while()
+    while();
     {
 
     }
